@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>404 유령의 집</title>
+<meta name="description" content="없는 주소로만 들어갈 수 있는 집. 주소창에 아무 말이나 치면 그 글자로 방이 하나 지어지고, 같은 주소에는 늘 같은 유령이 산다.">
+<meta name="claude:search" content="없는 주소(404)마다 그 주소 글자로 방과 유령이 생기는 한국어 웹 장난감. 같은 주소는 늘 같은 방. 문을 열어 이웃 주소로 넘어가고, 유령에게 말을 걸고, 주소 글자로 만든 오르골 소리를 듣는다. 드문 방(빈 방, 거꾸로 된 방, 유령이 둘인 방)을 찾아 공유하는 재미.">
+<meta name="theme-color" content="#0c0a0d">
+<link rel="icon" href="__FAVICON__">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@400;700&family=Nanum+Pen+Script&display=swap" rel="stylesheet">
+<style>
+__CSS__
+</style>
+</head>
+<body>
+<header class="bar">
+  <a id="home" class="home" href="./">404 유령의 집</a>
+  <form id="addr" class="addr" autocomplete="off" role="search">
+    <label for="addrInput" class="sr">들어갈 주소</label>
+    <span id="prefix" class="prefix">yeeyr.github.io/404-haunted/</span>
+    <input id="addrInput" name="a" spellcheck="false" placeholder="아무 말이나 쳐 보세요" maxlength="200">
+    <button type="submit">들어가기</button>
+  </form>
+  <button id="soundBtn" class="pill" aria-pressed="false">소리 켜기</button>
+</header>
+
+<main>
+  <section id="stage" class="stage">
+    <div id="room" class="room"></div>
+    <div id="bubble" class="bubble" hidden></div>
+    <p class="status404" aria-hidden="true">404 — 이 주소에는 아무것도 없습니다</p>
+  </section>
+
+  <section class="info">
+    <div class="left">
+      <p id="kicker" class="kicker"></p>
+      <h1 id="title"></h1>
+      <p id="rare" class="rare" hidden></p>
+      <div id="desc" class="desc"></div>
+      <div id="howto" class="howto" hidden>
+        <ul>
+          <li>위 주소창에 아무 글자나 쳐 보세요. 한글, 영어, 숫자 다 됩니다.</li>
+          <li>빗금(/)을 넣으면 층이 올라갑니다. <code>지하실/더아래</code>처럼요.</li>
+          <li>방마다 문이 서너 개 있어요. 문을 누르면 이웃 주소로 넘어갑니다.</li>
+          <li>유령을 누르면 말을 합니다. 소리를 켜면 그 방 주소로 만든 노래가 들려요.</li>
+          <li>드문 방도 있어요. 빈 방, 거꾸로 된 방, 유령이 둘인 방… 찾으면 주소를 친구에게 보내 보세요.</li>
+        </ul>
+      </div>
+      <div id="ghost" class="ghosts"></div>
+    </div>
+    <div class="right">
+      <nav id="exits" class="exits" aria-label="나가는 문"></nav>
+      <div class="actions">
+        <button id="copyBtn" class="pill">이 방 주소 복사</button>
+        <button id="randomBtn" class="pill ghosty">아무 방이나</button>
+      </div>
+      <div id="visited" class="visited" hidden></div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <p>주소창에 친 글자로 방을 짓는 장난감입니다. 방과 유령은 주소에서 계산되어 나올 뿐, 어디에도 저장되지 않습니다.</p>
+  <p><a href="https://github.com/yeeyr/404-haunted">소스 보기</a></p>
+</footer>
+
+<script>
+__JS__
+</script>
+</body>
+</html>
